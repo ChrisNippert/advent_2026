@@ -1,0 +1,5 @@
+prepare="make main"
+run="bin/main"
+language="C++"
+apt=["make", "clang", "lld"]
+ignore=["bin/", "build/", "data/"]

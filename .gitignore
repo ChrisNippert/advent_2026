@@ -1,0 +1,19 @@
+# Rust output
+target/
+
+# C++ make output
+bin/
+
+# meson/ninja output
+build/
+
+
+data/
+
+# Day 4 temp benchmarking
+bench/
+
+# Other User Code
+kev/
+devin/
+kevin/

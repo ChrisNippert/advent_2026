@@ -1,0 +1,6 @@
+prepare="prepare.sh"
+run="target/release/day_1"
+language="Rust"
+apt=["build-essential", "curl"]
+ignore=["target/", "input"]
+category="human"

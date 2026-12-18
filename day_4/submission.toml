@@ -1,0 +1,6 @@
+prepare="make bin/main_best"
+run="bin/main_best"
+language="C++"
+apt=["make", "clang", "lld"]
+ignore=["bin/", "data/", "bench/", "kevin/"]
+category="human"

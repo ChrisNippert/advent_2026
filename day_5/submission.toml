@@ -1,0 +1,6 @@
+prepare="make"
+run="bin/main"
+language="C++"
+apt=["make", "clang", "lld"]
+ignore=["bin/", "data/"]
+category="human"
